@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
         },{id: "news-our-joint-work-with-aldo-pacchiano-and-tavor-baharav-on-the-good-the-bad-and-the-sampled-a-no-regret-approach-to-safe-online-classification-is-now-on-arxiv",
           title: 'Our joint work with Aldo Pacchiano and Tavor Baharav on “The Good, the...',
           description: "",
