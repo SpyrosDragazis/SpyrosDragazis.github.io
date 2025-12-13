@@ -13,10 +13,8 @@
       value: English (C2), French (C1), Greek (native)
     - name: Email
       value: spyrosdrgz@gmail.com
-    - name: Phone
-      value: +1 857-234-7197
     - name: LinkedIn
-      value: linkedin.com/in/spyros-dragazis
+      value: "<a href=\"https://www.linkedin.com/in/spyros-dragazis\" target=\"_blank\" rel=\"noopener\">linkedin.com/in/spyros-dragazis</a>"
 
 - title: Education
   type: time_table
@@ -65,13 +63,13 @@
       institution: High School and University Level (1st-2nd year courses)
       year: 2019 - 2021
 
-- title: Publications
-  type: time_table
-  contents:
-    - title: "High probability contextual bandits for optimal dosage selection"
-      year: Under Submission
-    - title: "No-Regret Safety: Balancing Tests and Misclassification in Logistic Bandits"
-      year: Under Submission
+# - title: Publications
+#   type: time_table
+#   contents:
+#     - title: "High probability contextual bandits for optimal dosage selection"
+#       year: Under Submission
+#     - title: "No-Regret Safety: Balancing Tests and Misclassification in Logistic Bandits"
+#       year: Under Submission
 
 - title: Fellowships and Awards
   type: time_table
@@ -100,5 +98,4 @@
 - title: Other Interests
   type: list
   contents:
-    - "<u>Sports:</u> Handball, Running, Hiking, Cycling"
-    - "<u>Games:</u> Chess"
+    - "Cooking, Photography, Chess"
