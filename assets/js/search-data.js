@@ -16,20 +16,14 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
-        },{id: "nav-cv",
-          title: "cv",
+        },{id: "news-our-joint-work-with-aldo-pacchiano-and-tavor-baharav-on-the-good-the-bad-and-the-sampled-a-no-regret-approach-to-safe-online-classification-is-now-on-arxiv",
+          title: 'Our joint work with Aldo Pacchiano and Tavor Baharav on “The Good, the...',
           description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "books-the-godfather",
-          title: 'The Godfather',
+          section: "News",},{id: "news-our-joint-work-estimating-hitting-times-locally-at-scale-with-fabian-spaeh-themis-harris-and-babis-tsourakakis-is-now-accepted-at-neurips-2025",
+          title: 'Our joint work Estimating Hitting Times Locally At Scale with Fabian Spaeh, Themis...',
           description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather.html";
-            },},{id: "news-our-joint-work-with-aldo-pacchiano-and-tavor-baharav-on-no-regret-safety-balancing-tests-and-misclassification-in-logistic-bandits-has-been-accepted-at-exait-icml",
-          title: 'Our joint work with Aldo Pacchiano and Tavor Baharav on “No-Regret Safety: Balancing...',
+          section: "News",},{id: "news-i-ll-present-our-paper-safety-by-design-high-probability-constrained-contextual-bandits-with-aldo-pacchiano-at-the-reliable-machine-learning-workshop-at-neurips-2025",
+          title: 'I’ll present our paper “Safety by Design: High-Probability Constrained Contextual Bandits” with Aldo...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
