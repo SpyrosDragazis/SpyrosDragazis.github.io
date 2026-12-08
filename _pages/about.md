@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a third-year CS PhD student at Boston University, working with Professor [Aldo Pacchiano](https://www.aldopacchiano.ai/). My research interests include bandit algorithms, reinforcement learning, and online learning with a focus on safety constraints and optimal decision-making under uncertainty.
+I'm a fourth-year CS PhD student at Boston University, working with Professor [Aldo Pacchiano](https://www.aldopacchiano.ai/). My research interests include bandit algorithms, reinforcement learning, and online learning with a focus on safety constraints and optimal decision-making under uncertainty.
 
 Prior to my studies at Boston University, I received my Integrated Master's degree in Electrical and Computer Engineering from the National Technical University of Athens, Greece, where I worked with Professor [Dimitris Fotakis](http://www.softlab.ntua.gr/~fotakis/) and [Evripidis Bampis](https://webia.lip6.fr/~bampise/) on scheduling algorithms with predictions.
 
